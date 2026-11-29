@@ -963,7 +963,7 @@ function addToGoogleCalendar() {
 }
 
 function addSangeetToCalendar() {
-  const title = encodeURIComponent("The Rytham of Beats - Sangeet Sandhya (Jimmy & Palak)");
+  const title = encodeURIComponent("The Rhythm of Beats - Sangeet Sandhya (Jimmy & Palak)");
   const details = encodeURIComponent("Sangeet Sandhya celebration for Jimmy Jani & Palak Nayak.\nVenue: Fairfield by Marriott Hotel, Mumbai.");
   const location = encodeURIComponent("Fairfield by Marriott Hotel, Andheri East, Mumbai");
   // 20270227T123000Z (6:00 PM IST is 12:30 UTC) to 20270227T183000Z
